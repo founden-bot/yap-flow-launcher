@@ -1,0 +1,7 @@
+body:
+  - type: input
+    attributes:
+      name: history_path
+      label: Custom history.sqlite path (optional)
+      description: Leave blank to auto-detect Yap (Microsoft Store and direct Windows installer).
+      defaultValue: ""

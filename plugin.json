@@ -1,0 +1,12 @@
+{
+  "ID": "83260305-63ca-47ab-8ea6-bf974a36eb3a",
+  "ActionKeyword": "yap",
+  "Name": "Yap Dictation",
+  "Description": "Search and copy your offline Yap voice dictations on Windows, open Yap, or launch offline audio transcription.",
+  "Author": "Yap",
+  "Version": "1.0.0",
+  "Language": "python",
+  "Website": "https://yapapp.cc/windows",
+  "ExecuteFileName": "main.py",
+  "IcoPath": "Images\\app.png"
+}
