@@ -21,6 +21,12 @@ Need Yap for Windows? Download it at [yapapp.cc/windows](https://yapapp.cc/windo
 
 This plugin opens your local Yap SQLite database (`%APPDATA%\Yap\dictation-history\history.sqlite` or the Microsoft Store AppContainer equivalent) in read-only mode. Nothing is uploaded, logged externally, or modified.
 
+## Team Lifetime Licences & Offline Workflows
+
+- **Multi-Seat Team Lifetime Bundles (Mac + Windows + iPhone + Android, pay once on Stripe):** 3 seats ($267), 5 seats ($395), or 10 seats ($690) once with instant VAT/EIN invoice at [yapapp.cc/teams/lifetime](https://yapapp.cc/teams/lifetime?utm_source=github&utm_medium=readme&utm_campaign=flow-launcher&utm_content=teams).
+- **IT, HIPAA, GDPR & ABA Rule 1.6 Procurement Kits + 3-Year TCO Calculator:** [yapapp.cc/procurement](https://yapapp.cc/procurement?utm_source=github&utm_medium=readme&utm_campaign=flow-launcher&utm_content=procurement)
+- **Open-source Voice Coding & Workflow Kit:** [founden-bot/offline-voice-coding-kit](https://github.com/founden-bot/offline-voice-coding-kit)
+
 ## License
 
 MIT License. Copyright (c) 2026 O-mega Enterprise, Inc. (Yap).
